@@ -1,0 +1,8 @@
+variant,seed,local_open_order_fraction,largest_open_order_domain_fraction,strict_hexagon_count,late_hexagon_frame_persistence,late_core_bond_retention
+target_aware_prototype,25,0.71484375,0.701171875,63,0.9743805,0.9997092
+motif_feedback_off_coordination_attenuation_on,25,0.74609375,0.7421875,58,0.9759756,0.9999415
+motif_feedback_off_coordination_attenuation_on,73,0.701171875,0.697265625,40,0.9724666,1.0
+motif_feedback_off_coordination_attenuation_on,137,0.755859375,0.7421875,46,0.9801767,0.9998895
+all_state_conditioned_dynamics_off,25,0.703125,0.701171875,42,0.9761907,0.9995664
+all_state_conditioned_dynamics_off,73,0.751953125,0.734375,46,0.9687416,0.9999059
+all_state_conditioned_dynamics_off,137,0.791015625,0.7890625,57,0.9767639,0.9999716
